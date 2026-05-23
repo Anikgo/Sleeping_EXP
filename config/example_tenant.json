@@ -1,0 +1,16 @@
+{
+  "data": {
+    "project": {
+      "tenantId": "example",
+      "_id": "000000000000000000000000",
+      "zoneMapping": {
+        "cam_02": {
+          "zone": "example_ch30",
+          "pipeline": [],
+          "roomIds": [],
+          "rstpUrl": "rtsp://USER:PASSWORD@HOST:554/cam/realmonitor?channel=30&subtype=0"
+        }
+      }
+    }
+  }
+}

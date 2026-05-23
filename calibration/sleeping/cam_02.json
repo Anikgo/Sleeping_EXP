@@ -1,0 +1,152 @@
+{
+  "camera_id": "cam_02",
+  "grid_rows": 4,
+  "grid_cols": 4,
+  "frame_height": 1080,
+  "frame_width": 1920,
+  "zones": {
+    "0_0": {
+      "sample_count": 0,
+      "expected_height": null,
+      "expected_aspect_ratio": null,
+      "expected_torso_vector": null,
+      "expected_shoulder_hip_distance": null
+    },
+    "0_1": {
+      "sample_count": 62,
+      "expected_height": 239.21120672478798,
+      "expected_aspect_ratio": 0.38996970391133834,
+      "expected_torso_vector": [
+        -0.06519370501831548,
+        0.9978726275562352
+      ],
+      "expected_shoulder_hip_distance": 85.58410992069717
+    },
+    "0_2": {
+      "sample_count": 0,
+      "expected_height": null,
+      "expected_aspect_ratio": null,
+      "expected_torso_vector": null,
+      "expected_shoulder_hip_distance": null
+    },
+    "0_3": {
+      "sample_count": 0,
+      "expected_height": null,
+      "expected_aspect_ratio": null,
+      "expected_torso_vector": null,
+      "expected_shoulder_hip_distance": null
+    },
+    "1_0": {
+      "sample_count": 101,
+      "expected_height": 276.859420674927,
+      "expected_aspect_ratio": 0.49624355069675086,
+      "expected_torso_vector": [
+        0.13536768121957077,
+        0.9907954334176338
+      ],
+      "expected_shoulder_hip_distance": 128.02002877211555
+    },
+    "1_1": {
+      "sample_count": 151,
+      "expected_height": 326.26079574956316,
+      "expected_aspect_ratio": 0.5670505142445657,
+      "expected_torso_vector": [
+        -0.12910577160267192,
+        0.9916308283524059
+      ],
+      "expected_shoulder_hip_distance": 125.57754462201193
+    },
+    "1_2": {
+      "sample_count": 695,
+      "expected_height": 250.23276653546955,
+      "expected_aspect_ratio": 0.5378610768752514,
+      "expected_torso_vector": [
+        -0.16160233073272592,
+        0.9868559604632028
+      ],
+      "expected_shoulder_hip_distance": 104.47663485927595
+    },
+    "1_3": {
+      "sample_count": 76,
+      "expected_height": 249.45033839787297,
+      "expected_aspect_ratio": 0.536666451942524,
+      "expected_torso_vector": [
+        -0.2858328854506363,
+        0.9582794798987211
+      ],
+      "expected_shoulder_hip_distance": 91.53151997963045
+    },
+    "2_0": {
+      "sample_count": 394,
+      "expected_height": 569.2441568569839,
+      "expected_aspect_ratio": 0.4036138783745623,
+      "expected_torso_vector": [
+        0.16675054177351306,
+        0.985999116033194
+      ],
+      "expected_shoulder_hip_distance": 179.33450151533668
+    },
+    "2_1": {
+      "sample_count": 10,
+      "expected_height": 550.385443222174,
+      "expected_aspect_ratio": 0.5785914159893636,
+      "expected_torso_vector": [
+        -0.1292516479731193,
+        0.9916118250082705
+      ],
+      "expected_shoulder_hip_distance": 178.8668162736761
+    },
+    "2_2": {
+      "sample_count": 0,
+      "expected_height": null,
+      "expected_aspect_ratio": null,
+      "expected_torso_vector": null,
+      "expected_shoulder_hip_distance": null
+    },
+    "2_3": {
+      "sample_count": 106,
+      "expected_height": 318.41350767371136,
+      "expected_aspect_ratio": 0.4343187654713049,
+      "expected_torso_vector": [
+        -0.24674855746212473,
+        0.9690795371848281
+      ],
+      "expected_shoulder_hip_distance": 107.27749043963688
+    },
+    "3_0": {
+      "sample_count": 2,
+      "expected_height": 459.22499999999997,
+      "expected_aspect_ratio": 0.5989117329779808,
+      "expected_torso_vector": [
+        0.47408376502102084,
+        0.8804797463562086
+      ],
+      "expected_shoulder_hip_distance": 158.26397323608398
+    },
+    "3_1": {
+      "sample_count": 9,
+      "expected_height": 378.6391940738084,
+      "expected_aspect_ratio": 0.8858030646355587,
+      "expected_torso_vector": [
+        -0.020281654458881374,
+        0.9997943060912132
+      ],
+      "expected_shoulder_hip_distance": 189.14238761463366
+    },
+    "3_2": {
+      "sample_count": 0,
+      "expected_height": null,
+      "expected_aspect_ratio": null,
+      "expected_torso_vector": null,
+      "expected_shoulder_hip_distance": null
+    },
+    "3_3": {
+      "sample_count": 0,
+      "expected_height": null,
+      "expected_aspect_ratio": null,
+      "expected_torso_vector": null,
+      "expected_shoulder_hip_distance": null
+    }
+  },
+  "updated_at": 1779142479.4472337
+}

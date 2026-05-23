@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+output/
+sleeping_alerts/
+sleeping_blinks/
+*.pt
+*.engine
+.env
+.DS_Store
